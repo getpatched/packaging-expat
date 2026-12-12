@@ -1,4 +1,6 @@
-The full UTF-8 C and C++ suites run against the built candidate library.
+The full UTF-8 C and C++ suites link the candidate build's internal
+`libexpatinternal.a`. The installed compatibility check exercises the
+packaged library separately.
 
 Debian's 2.5.0-1+deb12u5 source includes upstream's XML_GE allocation tracking
 but omits its matching `test_nsalloc_realloc_attributes` assertion update.
