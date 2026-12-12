@@ -4,6 +4,10 @@ This repository is a public maintenance recipe for Debian's Expat source package
 
 [Package CI](.github/workflows/package-ci.yml) runs on pushes to `main`, `getpatched/debian-bookworm`, and `getpatched/debian-trixie` and builds the targets pinned at the pushed branch tip. These checks use a temporary signed APT repository.
 
+Package CI tests the target distribution and architecture in Linux containers. The containers share the runner kernel. This recipe has no kernel-specific test matrix. [GetPatched support scope](https://github.com/getpatched/platform/blob/main/docs/project-policies.md#support-scope)
+
+[Package manifest](package-manifest.json) · [Patch metadata](patches/metadata.json)
+
 ## Candidate targets
 
 | Target | Exact Debian source | Candidate version | Status |
