@@ -2,6 +2,8 @@
 
 This repository is a public maintenance recipe for Debian's Expat source package. It keeps the upstream source separate from Debian's packaging, pins one exact Debian Security source per target, and carries a narrowly scoped backport with its regression probe.
 
+[Package CI](.github/workflows/package-ci.yml) runs on pushes to `main`, `getpatched/debian-bookworm`, and `getpatched/debian-trixie` and builds the targets pinned at the pushed branch tip. These checks use a temporary signed APT repository.
+
 ## Candidate targets
 
 | Target | Exact Debian source | Candidate version | Status |
